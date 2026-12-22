@@ -29,7 +29,7 @@
     <section id="home" class="home">
         <div class="home-content">
             <h3>Hello, I'm</h3>
-            <h1>Mallala MohankrishnaS</h1>
+            <h1>Mallala Mohankrishna</h1>
             <h2>Frontend Web Developer</h2>
             <p>
                 I love creating beautiful, responsive
@@ -55,28 +55,40 @@
         <h2 class="section-title">My Skills</h2>
 
         <div class="skills-container">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Python</div>
-            <div class="skill">Git & GitHub</div>
-        </div>
+</div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <h2 class="section-title">My Projects</h2>
+    
+   
+<!-- Projects Section -->
+<section id="projects" class="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <!-- Project Search Box -->
+    <input
+        type="text"
+        id="projectSearch"
+        placeholder="Search Projects..."
+    >
+
+    <div class="projects-container">
 
         <div class="project-card">
-            <h3>Personal Portfolio Website</h3>
-            <p>A responsive website showcasing my profile and skills.</p>
-        </div>
+    <h3>Personal Portfolio Website</h3>
+    <p>A responsive website showcasing my profile and skills.</p>
+    <button class="delete-btn">Delete Project</button>
+</div>
 
-        <div class="project-card">
-            <h3>Stock Tracker</h3>
-            <p>A Python project developed during my internship.</p>
-        </div>
-    </section>
+     <div class="project-card">
+    <h3>Stock Tracker</h3>
+    <p>A Python project developed during my internship.</p>
+    <button class="delete-btn">Delete Project</button>
+</div>   
+
+    </div>
+
+</section>
 
     <!-- Contact Section -->
     <section id="contact" class="contact">
@@ -88,7 +100,7 @@
             <input type="email" id="email" placeholder="Your Email" required>
 
             <textarea id="message" placeholder="Your Message" required></textarea>
-
+            <p id="charCount">Characters: 0</p>
             <button type="submit" class="btn">Send Message</button>
         </form>
 

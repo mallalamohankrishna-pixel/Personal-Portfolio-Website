@@ -145,26 +145,43 @@ section {
     box-shadow: 0 3px 12px rgba(0,0,0,0.08);
 }
 
+
 /* Projects */
 .projects {
     text-align: center;
 }
 
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
 .project-card {
-    display: inline-block;
-    vertical-align: top;
     width: 45%;
-    margin: 10px;
     padding: 30px;
     background: #f9f3ff;
     border-radius: 12px;
     border-left: 5px solid #7028a8;
     text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(112,40,168,0.15);
 }
 
 .project-card h3 {
     color: #7028a8;
     margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #666;
+    line-height: 1.7;
 }
 
 /* Contact */
