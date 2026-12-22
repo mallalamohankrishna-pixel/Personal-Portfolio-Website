@@ -87,3 +87,16 @@ I learned how HTML, CSS, and JavaScript work together to build an interactive we
 
 ### 7. Future Improvements
 I plan to add dark mode, improve animations, include more projects, and connect the contact form to a backend service so messages can be delivered.
+## Screenshots
+
+### 1. Home Page
+![Home Page](images/home.png)
+
+### 2. Skills Section
+![Skills Section](images/skills.png)
+
+### 3. Projects Section
+![Projects Section](images/projects.png)
+
+### 4. Contact Section
+![Contact Section](images/contact.png)
