@@ -67,44 +67,23 @@ The Personal Portfolio Website is designed to present my professional profile, t
 
 ## Week 5 – Documentation & Reflection
 
-### 1. Features Implemented
-- Dynamically generated skill cards.
-- Interactive skill selection using click events.
-- Contact form validation.
-- Email format validation.
-- Minimum 10-character message validation.
-- Live message character counter.
-- Project search and filter functionality.
-- Delete project functionality.
-- Responsive design for desktop and mobile devices.
+### 1. Project Overview
+The Personal Portfolio Website is an interactive website created for the Internova Web Development Internship. It presents my profile, technical skills, and projects in one place. The website contains Home, About, Skills, Projects, and Contact sections. It uses a purple and white theme and a responsive layout for desktop and mobile devices.
 
-### 2. JavaScript Concepts Used
-I used JavaScript variables, arrays, objects, functions, conditional statements, loops, and the filter() array method. I also implemented DOM manipulation, event listeners, and dynamic element creation and removal.
+### 2. Features Implemented
+The Skills section generates skill cards dynamically using JavaScript. Clicking a card displays a message. The Contact section validates required fields, email format, and a minimum message length of 10 characters. A live character counter updates as the visitor types. The Projects section has a search box to filter projects by name and Delete buttons to remove project cards from the page. Navigation links help visitors move between sections.
 
-### 3. Challenges and Solutions
-One challenge was displaying skills dynamically. I solved this using arrays, objects, and forEach(). I also faced challenges while implementing form validation, project search, and delete functionality. I solved them using conditional statements, DOM selection, and event handling.
+### 3. Technologies Used
+HTML5 provides the page structure, CSS3 handles styling and responsive layouts, and JavaScript adds interactive features. I used Visual Studio Code to write the code, GitHub to store the project, and GitHub Pages to publish the website.
 
-### 4. What I Learned
-I learned how to connect JavaScript with HTML and CSS. I improved my knowledge of DOM manipulation, event handling, form validation, array methods, and responsive web development. I also gained practical experience in building interactive websites.
+### 4. JavaScript Concepts Used
+The project uses variables, arrays, objects, functions, conditional statements, loops, and the filter() array method. DOM methods such as getElementById(), querySelector(), querySelectorAll(), createElement(), appendChild(), and remove() help select, create, display, and remove elements. Click, submit, and input event listeners make the page interactive.
 
-### 5. Future Improvements
-- Add Dark Mode.
-- Improve website animations.
-- Connect the contact form to a backend service.
-- Add more projects and skills.
+### 5. Challenges Faced and Solutions
+One challenge was displaying skills dynamically instead of writing every card in HTML. I solved this by storing skills in an array of objects and displaying them with filter() and forEach(). I also tested the project search and form validation in the browser, checking that the correct projects appeared and useful messages were displayed. When a feature did not work as expected, I reviewed the related HTML element IDs and JavaScript event code.
 
+### 6. What I Learned
+I learned how HTML, CSS, and JavaScript work together to build an interactive website. I gained practical experience with DOM manipulation, events, arrays, objects, form validation, and responsive design. Uploading the project to GitHub and publishing it with GitHub Pages also helped me practise project hosting.
 
-## Screenshots
-
-### Home Section
-![Home](images/home.png)
-
-### Skills Section
-![Skills](images/skills.png)
-
-### Projects Section
-![Projects](images/projects.png)
-
-### Contact Section
-![Contact](images/contact.png)
-
+### 7. Future Improvements
+I plan to add dark mode, improve animations, include more projects, and connect the contact form to a backend service so messages can be delivered.
